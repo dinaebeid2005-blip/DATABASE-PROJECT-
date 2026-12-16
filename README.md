@@ -397,83 +397,105 @@ To see the backend layer working, click **"turn browser checks OFF"** at the bot
 
 ### 13.1 Home Page
 
-<img src="screenshots/01_home.jpg" alt="Home" width="100%">
+<img width="1600" height="1856" alt="01_home" src="https://github.com/user-attachments/assets/d60ce9b7-c4ed-4d7d-9458-bea68d6a5901" />
+
 
 ### 13.2 Search and Filter (C2)
 
-<img src="screenshots/03_search_results.jpg" alt="Search results" width="100%">
+<img width="1600" height="1000" alt="03_search_results" src="https://github.com/user-attachments/assets/c5724ccf-a9f0-4f1f-bea6-230b7db35808" />
+
 
 ### 13.3 Sign Up Validation (C1)
 
-<img src="screenshots/05_signup_frontend_validation.jpg" alt="Sign up validation" width="100%">
+<img width="1600" height="1111" alt="05_signup_frontend_validation" src="https://github.com/user-attachments/assets/88c3d151-330f-4821-85a0-10902fdc55ce" />
+
 
 ### 13.4 Account (C1)
 
-<img src="screenshots/08_account.jpg" alt="Account" width="100%">
+<img width="1600" height="1137" alt="08_account" src="https://github.com/user-attachments/assets/cc34e7de-095a-465a-8946-79a4f1c1ab0b" />
+
 
 ### 13.5 Shopping Cart (C3)
 
-<img src="screenshots/10_cart.jpg" alt="Cart" width="100%">
+<img width="1600" height="1000" alt="10_cart" src="https://github.com/user-attachments/assets/499b80db-b589-4eb4-a569-dfc0d385f415" />
+
+
 
 ### 13.6 Cart Quantity Refused by Trigger (C3)
 
-<img src="screenshots/09_cart_add_refused_by_trigger.jpg" alt="Cart refused by trigger" width="100%">
+<img width="1600" height="1000" alt="09_cart_add_refused_by_trigger" src="https://github.com/user-attachments/assets/14fba9f5-bc15-4624-8f11-fc920019448e" />
+
 
 ### 13.7 Checkout with Promo Code (C4)
 
-<img src="screenshots/11_checkout_promo.jpg" alt="Checkout with promo" width="100%">
+<img width="1600" height="1000" alt="11_checkout_promo" src="https://github.com/user-attachments/assets/e88158e1-51c4-4a2d-844b-878a1ecd6b13" />
+
+
 
 ### 13.8 Declined Payment and Rollback (C4 + D3)
 
-<img src="screenshots/12_checkout_declined_rollback.jpg" alt="Declined payment rollback" width="100%">
+<img width="1600" height="1000" alt="12_checkout_declined_rollback" src="https://github.com/user-attachments/assets/45aa07f9-1d04-4779-ad0d-4021ecedb5f1" />
+
 
 ### 13.9 Order Placed (C4)
 
-<img src="screenshots/13_order_placed.jpg" alt="Order placed" width="100%">
+<img width="1600" height="1000" alt="13_order_placed" src="https://github.com/user-attachments/assets/2b53058c-abc2-4dea-be07-f84999b8b1fb" />
+
 
 ### 13.10 Order History (C5)
 
-<img src="screenshots/14_orders.jpg" alt="Orders" width="100%">
+<img width="1600" height="1000" alt="14_orders" src="https://github.com/user-attachments/assets/fd13161e-7307-4371-9ff9-2c1851c03970" />
+
 
 ### 13.11 Smart Robotics Project Builder
 
-<img src="screenshots/16_project_detail.jpg" alt="Project builder" width="100%">
+<img width="1600" height="1620" alt="16_project_detail" src="https://github.com/user-attachments/assets/e5f8db47-0712-4fea-9c91-c19a02236ebe" />
+
 
 ### 13.12 Custom Setup Builder
 
-<img src="screenshots/19_builder_compatible.jpg" alt="Setup builder" width="100%">
+<img width="1600" height="1437" alt="19_builder_compatible" src="https://github.com/user-attachments/assets/40e5da18-a25f-4401-b2e9-66a35f4ee0dc" />
+
 
 ### 13.13 Compatibility Checker
 
-<img src="screenshots/22_compatibility_checker.jpg" alt="Compatibility checker" width="100%">
+<img width="1600" height="1131" alt="22_compatibility_checker" src="https://github.com/user-attachments/assets/1ae0d191-4136-4e7b-a02c-e1e7bae69dd5" />
+
 
 ### 13.14 Budget Planner
 
-<img src="screenshots/24_budget_planner.jpg" alt="Budget planner" width="100%">
+<img width="1600" height="2206" alt="24_budget_planner" src="https://github.com/user-attachments/assets/d3fff85d-a910-4a4b-a932-f690c3b4a9b5" />
+
 
 ### 13.15 Admin Dashboard
 
-<img src="screenshots/26_admin_dashboard.jpg" alt="Admin dashboard" width="100%">
+<img width="1600" height="1199" alt="26_admin_dashboard" src="https://github.com/user-attachments/assets/0c983e2e-3045-4ace-9821-a3ddbf564130" />
+
 
 ### 13.16 Product Management (A1)
 
-<img src="screenshots/27_admin_products.jpg" alt="Admin products" width="100%">
+<img width="1600" height="1000" alt="27_admin_products" src="https://github.com/user-attachments/assets/d45625f7-2a69-4160-8923-4c708b95c141" />
+
 
 ### 13.17 Stock Monitoring (A2)
 
-<img src="screenshots/30_admin_stock.jpg" alt="Admin stock" width="100%">
+<img width="1600" height="1319" alt="30_admin_stock" src="https://github.com/user-attachments/assets/4e4f0752-8f02-497c-b51f-3ca1beda5921" />
+
 
 ### 13.18 Supplier Orders (A3)
 
-<img src="screenshots/31_admin_supplier_orders.jpg" alt="Supplier orders" width="100%">
+<img width="1600" height="1670" alt="31_admin_supplier_orders" src="https://github.com/user-attachments/assets/f95aa4d1-1c39-42cb-889a-794e0918d10d" />
+
 
 ### 13.19 Promo Codes (A4)
 
-<img src="screenshots/33_admin_promos.jpg" alt="Promo codes" width="100%">
+<img width="1600" height="1000" alt="33_admin_promos" src="https://github.com/user-attachments/assets/c20c2350-4504-42d3-b33c-c33541ee02fb" />
+
 
 ### 13.20 Reports (A5)
 
-<img src="screenshots/36_admin_reports.jpg" alt="Reports" width="100%">
+<img width="1600" height="2877" alt="36_admin_reports" src="https://github.com/user-attachments/assets/d7eec7ed-1c9d-47c2-8d61-cbb3398cfb06" />
+
 
 ---
 
