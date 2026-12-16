@@ -77,7 +77,8 @@ The project uses a MySQL database named `buildmysetup`.
 
 ### Entity Relationship Diagram
 
-<img src="screenshots/00_erd.jpg" alt="ERD" width="100%">
+<img width="3556" height="2016" alt="00_erd" src="https://github.com/user-attachments/assets/ec85cef0-b24d-4bae-bbdb-1f06e110ebe6" />
+
 
 ### Tables
 
